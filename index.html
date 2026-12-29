@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Future AI YouTube Auto</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b1020;
+      --card: #121a30;
+      --border: #233055;
+      --text: #e8eefc;
+      --muted: #9eb0d8;
+      --accent: #00d4ff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: radial-gradient(circle at top right, #13284f 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    main {
+      max-width: 760px;
+      width: 100%;
+      margin: 48px auto;
+      padding: 0 20px;
+      flex: 1;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #06131f;
+      background: var(--accent);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 { margin: 0 0 10px; font-size: 28px; }
+    h2 { margin: 24px 0 8px; font-size: 18px; color: var(--accent); }
+    p, li { color: var(--muted); }
+    ul { padding-left: 20px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 24px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 10px 16px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: #0e162a;
+      color: var(--text);
+      font-weight: 600;
+      font-size: 14px;
+    }
+    .btn:hover { border-color: var(--accent); text-decoration: none; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      padding: 20px;
+      border-top: 1px solid rgba(35, 48, 85, 0.5);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="card">
+      <span class="badge">Personal Automation Tool</span>
+      <h1>Future AI YouTube Auto</h1>
+      <p>
+        <strong>Future AI YouTube Auto</strong> is a private, single-owner automation tool used solely
+        by its owner to create, upload, and analyze educational Future AI news videos (in Hinglish)
+        on the owner's own YouTube channel.
+      </p>
+
+      <h2>What the App Does</h2>
+      <ul>
+        <li>Uploads owner-approved automated educational videos and Shorts to the owner's YouTube channel via the YouTube Data API v3.</li>
+        <li>Reads basic video statistics (views, likes, comments) and audience retention metrics via the YouTube Analytics API to improve future video pacing and hooks.</li>
+        <li>Does not accept public sign-ups, collect visitor information, or sell or share any Google user data with third parties.</li>
+      </ul>
+
+      <div class="links">
+        <a class="btn" href="./privacy.html">Privacy Policy</a>
+        <a class="btn" href="./terms.html">Terms of Service</a>
+        <a class="btn" href="https://github.com/sumitxyz080-arch" rel="noopener noreferrer">Owner GitHub Profile</a>
+      </div>
+    </div>
+  </main>
+  <footer>
+    &copy; 2026 Future AI YouTube Auto &middot; <a href="./privacy.html">Privacy Policy</a> &middot; <a href="./terms.html">Terms of Service</a>
+  </footer>
+</body>
+</html>
